@@ -1,0 +1,82 @@
+[project]
+name = "t326-projeto3"
+version = "0.1.0"
+description = "python cnn for classification of fruits and vestibles"
+authors = [
+    {name = "Your Name",email = "you@example.com"}
+]
+readme = "README.md"
+requires-python = ">=3.10, <4.0"
+dependencies = [
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry.group.dev.dependencies]
+black = "^25.11.0"
+autoflake = "^2.3.1"
+isort = "^7.0.0"
+flake8 = "^7.3.0"
+autopep8 = "^2.3.2"
+pre-commit = "^4.5.0"
+
+[tool.black]
+line-length = 88
+target-version = ['py311']
+include = '\.pyi?$'
+exclude = '''
+/(
+    \.eggs
+  | \.git
+  | \.hg
+  | \.mypy_cache
+  | \.tox
+  | \.venv
+  | _build
+  | buck-out
+  | build
+  | dist
+  | artifacts
+  | data
+
+)/
+'''
+
+[tool.autoflake]
+remove-all-unused-imports = true
+remove-unused-variables = true
+expand-star-imports = true
+ignore-init-module-imports = true
+in-place = true
+recursive = true
+exclude = [
+    ".venv",
+    "build",
+    "dist",
+    "data"
+]
+
+[tool.flake8]
+max-line-length = 88
+extend-ignore = [
+    "E203",  # space before ':', conflicts with black
+    "W503",  # line break before binary operator, conflicts with black
+]
+exclude = [
+    ".venv",
+    ".venv/*",
+    "build",
+    "build/*",
+    "dist",
+    "dist/*",
+    "data"
+]
+max-complexity = 10
+
+[tool.isort]
+profile = "black"
+line_length = 88
+skip = [".venv", "build", "dist", "data"]

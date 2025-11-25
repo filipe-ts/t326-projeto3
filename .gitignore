@@ -1,0 +1,74 @@
+# Byte-compiled / optimized / compiled Python files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Environment variables and setup
+.env
+.env.*
+*.env
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Pytest cache
+.pytest_cache/
+
+# macOS system files
+.DS_Store
+
+# Coverage reports
+htmlcov/
+.coverage
+*.cover
+*.py,cover
+.coverage.*
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.pid
+*.swap
+*.swo
+*.swp
+
+# Packaging files
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# MyPy and Type Checking
+.mypy_cache/
+
+# PyCharm IDE specific
+.idea/
+
+# VS Code
+.vscode/
+
+# Poetry lock file (if regenerating)
+poetry.lock
+
+# Ignore node_modules if present
+node_modules/
+
+# Test artifacts
+*.test-output/
+pip-wheel-metadata/
+
+# Miscellaneous
+*.bak
+*.orig
+*.old
+**/__pypackages__/
