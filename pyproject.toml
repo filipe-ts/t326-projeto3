@@ -6,8 +6,18 @@ authors = [
     {name = "Your Name",email = "you@example.com"}
 ]
 readme = "README.md"
-requires-python = ">=3.10, <4.0"
+requires-python = ">=3.10, <3.14"
 dependencies = [
+    "notebook (>=7.5.0,<8.0.0)",
+    "kagglehub (>=0.3.13,<0.4.0)",
+    "pandas (>=2.3.3,<3.0.0)",
+    "matplotlib (>=3.10.7,<4.0.0)",
+    "pydantic (>=2.12.4,<3.0.0)",
+    "jupyter (>=1.1.1,<2.0.0)",
+    "ipywidgets (>=8.1.8,<9.0.0)",
+    "opencv-python (>=4.12.0.88,<5.0.0.0)",
+    "tensorflow (>=2.20.0,<3.0.0)",
+    "scikit-learn (>=1.7.2,<2.0.0)"
 ]
 
 

@@ -72,3 +72,6 @@ pip-wheel-metadata/
 *.orig
 *.old
 **/__pypackages__/
+
+# Data and Datasets
+data/
